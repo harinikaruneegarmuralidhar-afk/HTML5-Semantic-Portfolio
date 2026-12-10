@@ -78,14 +78,13 @@
     <footer>
         <p>Copyright 2026 My Portfolio</p>
     </footer>
-<button id="themeToggle">🌙 Dark Mode</button>
+    <button id="themeToggle">🌙 Dark Mode</button>
 
 <script>
 const themeButton = document.getElementById("themeToggle");
 
 themeButton.addEventListener("click", function() {
-    const currentTheme =
-        document.documentElement.getAttribute("data-theme");
+    const currentTheme = document.documentElement.getAttribute("data-theme");
 
     if (currentTheme === "dark") {
         document.documentElement.removeAttribute("data-theme");
