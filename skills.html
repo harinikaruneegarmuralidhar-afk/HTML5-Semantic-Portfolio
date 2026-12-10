@@ -1,88 +1,75 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="My technical skills and certifications">
-
-    <title>My Skills - Portfolio</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>My Skills</h1>
+<header>
+    <h1>My Skills</h1>
+    <p>Technical skills and learning areas</p>
+</header>
 
-        <nav aria-label="Main Navigation">
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="skills.html">Skills</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
 
-    <main>
-
-        <section>
-            <h2>Programming Languages</h2>
-
-            <ul>
-                <li>Java</li>
-                <li>C Programming</li>
-                <li>Python</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Web Development Skills</h2>
-
-            <ul>
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>Basic JavaScript</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Database Skills</h2>
-
-            <ul>
-                <li>MySQL</li>
-                <li>DBMS Fundamentals</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Certifications</h2>
-
-            <ul>
-                <li>Foundational Course on Applied AI/ML</li>
-                <li>Data Structures and Algorithms</li>
-            </ul>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Copyright 2026 My Portfolio</p>
-    </footer>
 <button id="themeToggle">🌙 Dark Mode</button>
+
+<main>
+    <section>
+        <h2>Programming Languages</h2>
+        <ul>
+            <li>Java</li>
+            <li>C Programming</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Web Development</h2>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Responsive Web Design</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Tools</h2>
+        <ul>
+            <li>Eclipse IDE</li>
+            <li>Visual Studio Code</li>
+            <li>GitHub</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Currently Learning</h2>
+        <ul>
+            <li>Advanced CSS3</li>
+            <li>Java Programming</li>
+            <li>Responsive Architecture</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
 
 <script>
 const themeButton = document.getElementById("themeToggle");
 
-themeButton.addEventListener("click", function() {
-    const currentTheme =
-        document.documentElement.getAttribute("data-theme");
+themeButton.addEventListener("click", function () {
+    const currentTheme = document.documentElement.getAttribute("data-theme");
 
     if (currentTheme === "dark") {
         document.documentElement.removeAttribute("data-theme");
@@ -93,5 +80,6 @@ themeButton.addEventListener("click", function() {
     }
 });
 </script>
+
 </body>
 </html>
