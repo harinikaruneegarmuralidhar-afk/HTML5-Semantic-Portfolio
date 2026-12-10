@@ -1,90 +1,69 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Contact me through my personal portfolio">
-
-    <title>Contact Me - Portfolio</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Contact Me</h1>
+<header>
+    <h1>Contact Me</h1>
+    <p>Let's connect and share ideas</p>
+</header>
 
-        <nav aria-label="Main Navigation">
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="skills.html">Skills</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
 
-    <main>
-
-        <section aria-labelledby="contact-heading">
-
-            <h2 id="contact-heading">Get In Touch</h2>
-
-            <p>
-                Feel free to contact me using the form below.
-            </p>
-
-            <form action="#" method="post">
-
-                <label for="name">Your Name:</label>
-                <input type="text"
-                       id="name"
-                       name="name"
-                       required>
-
-                <br><br>
-
-                <label for="email">Your Email:</label>
-                <input type="email"
-                       id="email"
-                       name="email"
-                       required>
-
-                <br><br>
-
-                <label for="message">Your Message:</label>
-                <textarea id="message"
-                          name="message"
-                          rows="5"
-                          required></textarea>
-
-                <br><br>
-
-                <button type="submit">Send Message</button>
-
-            </form>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Copyright 2026 My Portfolio</p>
-    </footer>
 <button id="themeToggle">🌙 Dark Mode</button>
+
+<main>
+    <section>
+        <h2>Get in Touch</h2>
+        <p>Thank you for visiting my portfolio!</p>
+        <p>You can contact me through the details below.</p>
+    </section>
+
+    <section>
+        <h2>Email</h2>
+        <p>
+            <a href="mailto:your-email@example.com">
+                your-email@example.com
+            </a>
+        </p>
+    </section>
+
+    <section>
+        <h2>Professional Profiles</h2>
+        <p>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+        </p>
+        <p>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
 
 <script>
 const themeButton = document.getElementById("themeToggle");
 
-themeButton.addEventListener("click", function() {
-    const currentTheme =
-        document.documentElement.getAttribute("data-theme");
+themeButton.addEventListener("click", function () {
+    const currentTheme = document.documentElement.getAttribute("data-theme");
 
     if (currentTheme === "dark") {
         document.documentElement.removeAttribute("data-theme");
@@ -95,5 +74,6 @@ themeButton.addEventListener("click", function() {
     }
 });
 </script>
+
 </body>
 </html>
