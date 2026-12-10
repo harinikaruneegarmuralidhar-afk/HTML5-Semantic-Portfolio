@@ -1,0 +1,126 @@
+
+/* 1. Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 3. Header */
+header {
+    background-color: #244fe0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* 4. Navigation */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 5. Main */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* 6. Sections */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* 7. Headings */
+h2 {
+    color: #244fe0;
+    margin-bottom: 15px;
+}
+
+/* 8. Lists */
+ul {
+    padding-left: 25px;
+}
+
+/* 9. Contact Form */
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+/* 10. Button */
+button {
+    background-color: #244fe0;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1735a0;
+}
+
+/* 11. Keyboard Accessibility */
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+/* 12. Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 13. Responsive Design */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
